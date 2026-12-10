@@ -1,0 +1,21 @@
+<div class="page">
+      <div class="tabs"> 
+        <button
+          type="button"
+          class="tab"
+          [class.active]="tab() === 'registration'"
+          (click)="tab.set('registration')"
+        >
+          Registration (Format A)
+        </button>
+        <button type="button" class="tab" [class.active]="tab() === 'order'" (click)="tab.set('order')">
+          Order (Format B)
+        </button>
+      </div>
+
+      @if (tab() === 'registration') {
+        <app-registration-form />
+      } @else {
+        <app-order-form />
+      }
+    </div>
