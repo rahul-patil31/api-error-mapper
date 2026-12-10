@@ -1,13 +1,13 @@
 {
   "name": "@bbdrahul/api-error-mapper",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Maps API validation errors to Angular reactive form controls",
   "keywords": ["angular", "reactive-forms", "validation", "api-errors"],
   "license": "MIT",
-  "author": "Your Name",
+  "author": "Rahul Patil",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bbdrahul/api-error-mapper.git"
+    "url": "https://github.com/rahul-patil31/api-error-mapper.git"
   },
   "peerDependencies": {
     "@angular/core": ">=17.0.0",
